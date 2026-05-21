@@ -1,4 +1,4 @@
-# LangGraph Memory Examples
+# LangGraph Memory
 
 Small Python examples that demonstrate how to add memory to a LangGraph chatbot using Groq-hosted chat models.
 
